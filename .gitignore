@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and model artifacts
+data/raw/*
+!data/raw/frames/
+!data/raw/frames/.gitkeep
+data/raw/frames/*
+!data/raw/frames/.gitkeep
+data/processed/
+data/embeddings/clip/*
+!data/embeddings/clip/.gitkeep
+data/embeddings/audioldm2/*
+!data/embeddings/audioldm2/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Generated media / metrics
+outputs/*
+!outputs/course_run_summary.json
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
