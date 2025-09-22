@@ -1,0 +1,11 @@
+{
+  "source": "retained_course_notebook",
+  "bridge_parameters": 21794829,
+  "checkpoint_reference": "bridge_best_epoch03_val0.5658.pt",
+  "checkpoint_epoch": 3,
+  "checkpoint_validation_loss_from_filename": 0.5658,
+  "successful_generation_timestamp": "2025-11-04T06:41:25",
+  "generated_audio_seconds": 10.0,
+  "sample_rate_hz": 16000,
+  "gradio_demo_present_in_notebook": true
+}
