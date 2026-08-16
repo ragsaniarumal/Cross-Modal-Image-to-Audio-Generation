@@ -1,4 +1,4 @@
-# VisualSound
+# VisualSound - Cross-Modal Image-to-Audio Generation
 
 **Cross-modal image-to-audio generation through learned embedding alignment**
 
